@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#285943">
+  <title>开口练英语 · 单元样板</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="shell">
+    <header class="topbar"><span class="brand">开口练英语</span><span class="tag">单元样板</span></header>
+    <section class="hero">
+      <p class="eyebrow">今天练一点，就会多一点</p>
+      <h1>从课本词句，走向开口表达</h1>
+      <p>先听，再读。发现问题后，试着读得更清楚。</p>
+    </section>
+    <section class="notice" aria-label="内容说明">当前是<strong>示例内容</strong>，尚未对应具体教材。选定首批教材后替换为经核对的单元词句。</section>
+    <section class="setup card" aria-label="当前单元">
+      <div><span class="setup-label">当前单元</span><strong>示例单元 · 打招呼</strong></div>
+      <p class="setup-note">入门测评可跳过。这个样板直接进入练习；教材选择会在接入真实内容后开放。</p>
+    </section>
+    <nav class="tabs" aria-label="练习类型">
+      <button class="tab active" data-task="word" aria-current="page">单词</button>
+      <button class="tab" data-task="sentence">重点句</button>
+      <button class="tab" data-task="dialogue">简短对话</button>
+    </nav>
+    <section class="practice card" aria-live="polite">
+      <p id="taskType" class="eyebrow">单词练习</p>
+      <h2 id="targetText">hello</h2>
+      <p id="taskHint" class="task-hint">试着清楚地读出这个词。</p>
+      <div class="controls">
+        <button id="listenBtn" class="secondary">听示范</button>
+        <button id="recordBtn" class="primary">开始录音</button>
+        <button id="playBtn" class="secondary" disabled>回听自己</button>
+      </div>
+      <p id="status" class="status" role="status">准备好了就开始。</p>
+      <div id="feedback" class="feedback" hidden></div>
+    </section>
+    <section class="card progress"><h2>我的练习</h2><p id="progressText">还没有练习记录。</p><button id="resetBtn" class="text-button">清除本机进度</button></section>
+    <footer>录音只在当前页面中供回听，关闭页面即释放；本机仅保存练习次数。语音识别结果可能不准确。</footer>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
